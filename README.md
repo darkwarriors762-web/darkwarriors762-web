@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi there 👋# Harshal Fashion Brand
+
+Welcome to my official GitHub profile.
+
+🌟 Premium Clutch & Fashion Accessories Brand  
+🌍 Based in India  
+
+Visit our official website:  
+👉 https://harshalmp.com
+
+Follow for more updates and projects.
 
 <!--
 **darkwarriors762-web/darkwarriors762-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
